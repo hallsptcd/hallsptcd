@@ -5,7 +5,7 @@
 - 👨🏻‍💻 Experience with Haskell, Prolog, Java, C++, and Fortran90
 - 👨🏻‍💻 Some basic experience with HTML and CSS
 - 👨🏻‍🎓 Qualifications: B.A. Physics & Astrophysics (TCD), M.Sc. Astrophysics (UCL), M.A. History (UCD), M.Sc. Data Science (TUD) 
-- 👨🏻‍🎓 Certifications: AZ-900 (Microsoft Azure Fundamentals), DP-900 (Azure Data Fundamentals), AI-900 (Azure AI Fundamentals), PL-900 (Power Platform Fundamentals), ITS-201 (IT Specialist in Databases), MO-201 (Excel Expert), PL-300 (Power BI Data Analyst Associate), AgilePM Foundation (APMG), Azure AI Engineer Associate (AI-102), and Fabric Data Engineer Associate (DP-700).
+- 👨🏻‍🎓 Certifications: Microsoft Azure Fundamentals (AZ-900), Azure Data Fundamentals (DP-900), Azure AI Fundamentals (AI-900), Power Platform Fundamentals (PL-900), IT Specialist in Databases (ITS-201), Excel Expert (MO-201), Power BI Data Analyst Associate (PL-300), AgilePM Foundation (APMG), Azure AI Engineer Associate (AI-102), and Fabric Data Engineer Associate (DP-700).
 - 🔗 I’m looking to collaborate on real-world Data Science projects
 - 📉 Creator of the UCF Crime Images (with Reference Captions) [dataset](https://www.kaggle.com/datasets/simonphall/ucf-crime-images/data?select=image_category_captions.csv), extracted from UCF Crime Dataset, on Kaggle.
 - 🌐 How to reach me: hallsp@tcd.ie
